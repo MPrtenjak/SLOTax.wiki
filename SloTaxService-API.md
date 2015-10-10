@@ -16,7 +16,19 @@ The rest of the page will guide you from bottom (`Certificate` class) to top (`T
 
 This is a small helper class which will return you the list of digital certificates on current computer or file system.
 
-You can search digital certificates **by Serial number** (`GetBySerialNumber`), **by Tax number** (`GetBytaxNumber`) or list **all digital keys issued by FURS** (`GetAllFursCertificates`), which is a government agency responsible for taxes.
+You can search digital certificates:
+* **by Serial number** (`GetBySerialNumber`), 
+* **by Tax number** (`GetBytaxNumber`) or 
+* list **all digital keys issued by FURS** (`GetAllFursCertificates`), which is a government agency responsible for taxes.
 
+###Settings
 
+Once you have got digital certificate, you can initiate `Settings` class. Constructor expect 3 elements:
+* digital certificate,
+* fursWebServiceURL (constant)
+* fursXmlNamespace (constant)
+
+As you can see, two of the arguments are constants, so you can initiate `Settings` class by passing only the digital certificate. With that in mind there are two helper methods:
+* `CreateTestSettings` (which will create settings for test environment)
+* `CreateProductionSettings` (which will create settings for production environment)
 
