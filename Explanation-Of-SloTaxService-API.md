@@ -1,5 +1,3 @@
-##This page will explain SloTaxService API 
-
 The API is clear and simple.
 
 The use case can be seen in test project **SloTaxGuiTest** which is simple XAML application _without any fancy programing concepts so it is really clean and easy to follow._
