@@ -8,9 +8,15 @@ The use case can be seen in test project **SloTaxGuiTest** which is simple XAML 
 
 The main class in the library is `TaxService` class which is responsible for communication with government servers.
 
-To initiate `TaxService` class you have to prepare a `Settings` object which holds the settings for communications and digital certificates. To help you manage digital certificates you can use `Certificate` helper class. The return value from government servers is unpacked in `ReturnValue` class
+To initiate `TaxService` class you have to prepare a `Settings` object which holds the settings for communications and digital certificates. To help you manage digital certificates you can use `Certificate` helper class. The return value from government servers is unpacked in `ReturnValue` class.
 
-The rest of the page will guide you from bottom (`Certificate` class) to top (`TaxService` class)
+The rest of the page will guide you from bottom (`Certificate` class) to top (`TaxService` class).
+
+###Certificate
+
+This is a small helper class which will return you the list of digital certificates on current computer or file system.
+
+You can search digital certificates **by Serial number** (`GetBySerialNumber`), **by Tax number** (`GetBytaxNumber`) or list **all digital keys issued by FURS** (`GetAllFursCertificates`), which is a government agency responsible for taxes.
 
 
 
