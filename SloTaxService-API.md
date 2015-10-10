@@ -55,8 +55,8 @@ The return value sent by government servers is parsed into ReturnValue class wit
 * `string ProtectedID` If the message was Invoice then this member holds Protective mark of the invoice issuer also known as ZOI - you are obligated to print this number on Invoice. If the message was not an Invoice then this member is empty
 * `string UniqueInvoiceID` If the message was Invoice then this member holds Unique identification invoice mark  also known as EOR. With this number you can show Tax Service people that you have indeed send this invoice to FURS. If the message was not an Invoice then this member is empty
 
+###Barcodes class
 
-
-
+If you send an invoice then you are also obligated to draw Barcode on Invoice and this class returns you the number (`BarCodeValue`) which you have to print as Barcode!
 
 
