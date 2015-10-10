@@ -1,0 +1,9 @@
+```C#
+      var certificateHelper = new Certificate();
+      var certificate = certificateHelper.GetByTaxNumber("10129014");
+      var settings = Settings.CreateTestSettings(certificate);
+      var ts = TaxService.Create(settings);
+
+      ReturnValue rv = ts.SendEcho("This is echo message");
+      MessageBox.Show(rv.Success.ToString());
+```
