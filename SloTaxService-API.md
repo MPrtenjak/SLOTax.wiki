@@ -44,6 +44,17 @@ You can send 3 types of messages to FURS:
 * **Invoice** message (`SendInvoice`) which is kind of main function because you will mostly use this one as you are required to send any Invoice you issue to customers
 * You can also use generic `Send` message which will determine the message type by its XML structure
 
+###ReturnValue class
+
+The return value sent by government servers is parsed into ReturnValue class with this members:
+
+* `bool Success' TRUE if everything is OK
+* `string ErrorMessage' Error message returned from FURS or any other error message caused by wrong message, wrong digital certificate or any other error. If 'Success' returns TRUE, then there is no error message and vice versa if there is an error message, the `Success` is FALSE
+* `XmlDocument MessageSendToFurs' The XML message send to FURS. This is your message with SOAP envelope and digitally signed (all this is done by TaxService class)
+* `XmlDocument MessageReceivedFromFurs' The whole message received from FURS if you want to save it ore something. The value of message is already parsed to this (`ReturnValue`) class
+* `string ProtectedID' If the message was Invoice then this member holds Protective mark of the invoice issuer also known as ZOI - you are obligated to print this number on Invoice. If the message was not an Invoice then this member is empty
+* `string UniqueInvoiceID' If the message was Invoice then this member holds Unique identification invoice mark  also known as EOR. With this number you can show Tax Service people that you have indeed send this invoice to FURS. If the message was not an Invoice then this member is empty
+
 
 
 
