@@ -1,0 +1,16 @@
+##This page will explain SloTaxService API 
+
+The API is clear and simple.
+
+The use case can be seen in test project **SloTaxGuiTest** which is simple XAML application _without any fancy programing concepts so it is really clean and easy to follow._
+
+##Quick preview
+
+The main class in the library is `TaxService` class which is responsible for communication with government servers.
+
+To initiate `TaxService` class you have to prepare a `Settings` object which holds the settings for communications and digital certificates. To help you manage digital certificates you can use `Certificate` helper class. The return value from government servers is unpacked in `ReturnValue` class
+
+The rest of the page will guide you from bottom (`Certificate` class) to top (`TaxService` class)
+
+
+
