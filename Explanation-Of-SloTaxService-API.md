@@ -36,8 +36,8 @@ As soon as you create a Setting class, you can initiate TaxServer class and star
 
 You can send 3 types of messages to FURS:
 * **Echo mesage** (`SendEcho`), which is a kind of test to see if everything works Ok
-* **Business Premise** message (`SendBusinessPremise`) _which is required before you can send Invoices. You are required to send this message whenever you change the location the store_
-* **Invoice** message (`SendInvoice`) which is kind of main function because you will mostly use this one _as you are required to send any Invoice you issue to customers_
+* **Business Premise** message (`SendBusinessPremise`) _which is required before you can send Invoices. You are required to send this message whenever you change the location of the store_
+* **Invoice** message (`SendInvoice`) which is kind of main function, because you will mostly use this one _as you are required to send any Invoice you issue to customers_
 * You can also use generic `Send` message which will determine the message type by its XML structure
 
 ###ReturnValue class
