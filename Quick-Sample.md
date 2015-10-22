@@ -1,7 +1,7 @@
 This example shows how easy is to send message to FURS:
 
 ```C#
-      var certificateHelper = new Certificate();
+      var certificateHelper = new Certificates();
       var certificate = certificateHelper.GetByTaxNumber("10129014");
       var settings = Settings.CreateTestSettings(certificate);
       var ts = TaxService.Create(settings);
