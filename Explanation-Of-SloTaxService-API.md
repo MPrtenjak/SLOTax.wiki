@@ -1,12 +1,12 @@
 The API is clear and simple. Use case can be seen in test project **SloTaxGuiTest** which is simple XAML application, _without any fancy programing concepts so it is really clean and easy to follow._
 
-##Quick preview
+## Quick preview
 
 The main class in the library is `TaxService` class which is responsible for communication with government servers.
 
 To initiate `TaxService` class you have to prepare a `Settings` object which holds the settings for communications and digital certificates. To help you manage digital certificates you can use `Certificate` helper class. The return value from government servers is unpacked in `ReturnValue` class.
 
-###Certificate class
+### Certificate class
 
 This is a small helper class which will return you the list of digital certificates on current computer or file system.
 
@@ -17,7 +17,7 @@ You can search digital certificates:
 
 If your certificate is on disk you can load it with `GetFromFile` function.
 
-###Settings class
+### Settings class
 
 Once you have got digital certificate, you can initiate `Settings` class. Constructor expect 3 elements:
 * digital certificate,
@@ -30,7 +30,7 @@ As you can see, two of the arguments are constants, so you can initiate `Setting
 
 Test and production environment are meant as environments on government servers so anything you send to test server (test environment) is discarded, **but anything you send to production servers will be stored and billed to you as taxes :bowtie:!** _Of course there is also a safety net, because to access production servers you need a production digital certificate!_
 
-###TaxServer class
+### TaxServer class
 
 As soon as you create a Setting class, you can initiate TaxServer class and start sending messages to FURS.
 
@@ -40,7 +40,7 @@ You can send 3 types of messages to FURS:
 * **Invoice** message (`SendInvoice`) which is kind of main function, because you will mostly use this one _as you are required to send any Invoice you issue to customers_
 * You can also use generic `Send` message which will determine the message type by its XML structure
 
-###ReturnValue class
+### ReturnValue class
 
 The return value sent by government servers is parsed into ReturnValue class with this members:
 
@@ -51,7 +51,7 @@ The return value sent by government servers is parsed into ReturnValue class wit
 * `string ProtectedID` If the message was Invoice, then this member holds **Protective mark of the invoice issuer** also known as **ZOI** - _you are obligated to print this number on Invoice_. If the message was not an Invoice then this member is empty
 * `string UniqueInvoiceID` If the message was Invoice, then this member holds **Unique identification invoice mark**  also known as **EOR**. _With this number you can show Tax Service people that you have indeed send this invoice to FURS_. If the message was not an Invoice then this member is empty
 
-###Barcodes class
+### Barcodes class
 
 If you send an invoice then you are **also obligated to draw Barcode on Invoice** and this class returns you the number (`BarCodeValue`) which you have to print as Barcode!
 
